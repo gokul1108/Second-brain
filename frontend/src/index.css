@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@theme {
+    --color-twitter-blue: #1DA1F2;
+    --color-purple-600: #5e58bf;
+    --color-purple-100: #dee8fe;
+    --color-purple-700: #5045e4;
+
+}
